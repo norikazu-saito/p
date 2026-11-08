@@ -588,7 +588,7 @@ x_2
 \]
 を計算すると，
 $x_1=106018308$，$x_2=43281793$
-が算出され，正しい値$x_1=102558961$，$x_2=41869520.5$とはだいぶ異なる．$\blacksquare$
+が算出され，正しい値 $x_1=205117922$，$x_2=83739041$ とはだいぶ異なる．$\blacksquare$
 </p>
 
 <div class="box">
@@ -601,9 +601,6 @@ print('b=',b)
 x=np.linalg.solve(A, b)
 print('x=',x)
 print('Ax=',A@x)
-y=np.array([102558961,41869520.5])
-print('y=',y)
-print('Ay=',A@y)
 
 <font color="#ffa500">Out [13]:</font> 
 A= [[ 6.49191210e+07 -1.59018721e+08]
@@ -611,8 +608,6 @@ A= [[ 6.49191210e+07 -1.59018721e+08]
 b= [1 0]
 x= [1.06018308e+08 4.32817930e+07]
 Ax= [ 0.65715453 -0.1278639 ]
-y= [1.02558961e+08 4.18695205e+07]
-Ay= [1. 0.]
 </pre>
 </div>
 
@@ -737,7 +732,6 @@ $\frac{f(a+h)-f(a)}{h}$ は，$f'(a)$ の十分良い近似値を与えること
 <ol>
 <li>U. W. Kulisch and W. L. Miranker: 
 <a href="https://www.jstor.org/stable/2030600" target="_blank" rel="noopener noreferrer">The arithmetic of the digital computer: a new approach</a>, SIAM Review 28 (1986) 1-40.<br>
-例2.6は，この論文からとりましたが，あれ？ということが書いてあります．どこでしょうか？</li>
 <li>高安亮紀，Juliaで精度保証付き数値計算，<a href="https://taklab-blog.blogspot.com/2021/01/rigorous-numerics-julia.html" target="_blank" rel="noopener noreferrer">https://taklab-blog.blogspot.com/2021/01/rigorous-numerics-julia.html</a><br>
 これもだいぶ参考にしました．</li>
 <li>齊藤宣一，数値解析（共立講座数学探求），共立出版，2017年</li>
